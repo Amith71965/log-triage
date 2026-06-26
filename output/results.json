@@ -1,0 +1,230 @@
+[
+  {
+    "service_name": "combo sshd",
+    "timestamp": "Jun 15 02:04:59",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Investigate the failed authentication requests from multiple users and potential network connectivity issues, and review system logs for suspicious activity."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 17 19:43:13",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Investigate the authentication failure and see if there are any issues with the user or host. Ensure correct usernames, passwords, and SSH configuration is in place."
+  },
+  {
+    "service_name": "combo sshd",
+    "timestamp": "Jun 18 01:30:59",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Check logs for authentication failures related to 'user unknown' and investigate further."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 20 09:20:05",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Verify SSH configuration and user access. Check logs for detailed authentication failure information."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 22 03:17:35",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check the SSH server logs and investigate authentication failures."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 22 13:16:31",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Investigate the authentication failure logs and take appropriate actions like restarting services or reviewing user accounts."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 25 04:41:51",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Review logrotate outputs for potential errors and investigate the cause of abnormal system behavior."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 27 08:05:37",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Investigate SSH authentication failures for the IPs and users involved, this could be due to configuration issues or permissions. Address the security risk by securing your network."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:46",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check the logs for specific details on the authentication failures and investigate potential issues with user accounts, network configurations, or security settings."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Investigate the SSH authentication failures. Check logs for specific error codes and implement appropriate mitigation strategies."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:38",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Verify SSH configuration and logs for possible issues with authentication. Review audit logs for security breaches."
+  },
+  {
+    "service_name": "klogind",
+    "timestamp": "Jun 30 20:53:06",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Review logs for specific authentication failures, check configuration for access permissions and Kerberos settings."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Review the sshd logs for specific authentication failures and potential configuration issues."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  1 10:56:41 combo sshd(pam_unix)[22272]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=195.129.24.210  user=root",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Review the SSH logs for further details on the authentication failures and investigate potential causes such as incorrect username/password, firewall issues, or misconfigured SSH settings."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  3 10:05:25 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Examine logs for specific connection details and potential errors. Investigate network connectivity and server setup."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  3 23:16:09 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Investigate the connections from the specified IP address and identify potential security vulnerabilities or configuration issues."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:36:28",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Check logs for specific error messages and investigate further."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  6 18:00:56 2005",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Review logrotate configuration and check for any errors or inconsistencies."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 23:09:45",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Investigate the 'ALERT exited abnormally' message in the logrotate output and check for any disk space issues, or errors in the logs of other services that might be interacting with FTP."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 11:35:59 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Verify the connection to the server and log files."
+  },
+  {
+    "service_name": "combo ftpd",
+    "timestamp": "Jul  9 22:53:22 2005",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Investigate the connection from host129.206.196.21.maximumasp.com to combo ftpd. The error suggests an issue with FTP communication, which may require a network or server configuration check."
+  },
+  {
+    "service_name": "combo ftpd",
+    "timestamp": "Jul 9 22:53:22 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Check log rotation settings for logs from the combo ftpd process."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 10 16:01:43",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Review SSH logs for authentication failures and analyze the root cause."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 10 16:02:00",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Analyze the authentication failure logs to understand why this is happening and address the root cause. This may involve checking the user credentials, SSH config, and firewall rules."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:03",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check logs for detailed error messages. Possible issues with SSH authentication or server configuration."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 06:09:44, Jul 13 04:08:25, Jul 14 14:59:42, Jul 14 15:00:09, Jul 14 15:00:22, Jul 14 15:00:36, Jul 14 15:00:49, Jul 14 15:01:03, Jul 14 15:01:16, Jul 14 15:01:48",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check log rotation and ensure it's not impacting sshd sessions."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 15 23:42:43 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Check the ftpd logs for errors and ensure they are properly configured."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 17 06:13:37 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Analyze log entries to identify the specific connection issues and implement necessary fixes."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 17 12:30:48 UTC",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Investigate the 'ftpd' logs for connection attempts and determine the cause of the failures."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 18 04:03:25",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check the SSHd logs for detailed authentication failures.  Review firewall rules, and ensure proper user configurations are in place."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 20 23:37:40",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check system logs for authentication failures and investigate specific SSH clients."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 22 09:27:24 2005",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Check logrotate output for details and determine how to resolve the error."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "suggested_remediation": "Check the logs for authentication failures and troubleshoot."
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 24 13:46:32 2005",
+    "error_severity": "INFO",
+    "suggested_remediation": "Investigate the log messages about 'ALERT exited abnormally' to determine the root cause of these errors."
+  },
+  {
+    "service_name": "combo ftpd",
+    "timestamp": "Jul 25 23:24:09 2005",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Check the Transport endpoint is connected and resolve any connectivity issues."
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 26 07:02:27",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Check the logs for specific errors related to authentication failures and investigate further."
+  },
+  {
+    "service_name": "kernel",
+    "timestamp": "Jul 27 14:41:57",
+    "error_severity": "CRITICAL",
+    "suggested_remediation": "Disable ACPI mode and verify BIOS settings."
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59",
+    "error_severity": "WARNING",
+    "suggested_remediation": "Investigate PCI Hot Plug error and try to find the root cause."
+  }
+]

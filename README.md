@@ -1,40 +1,64 @@
 # log-triage
 
-AI-powered log anomaly detector. Reads raw system logs, routes through local Gemma, outputs structured JSON per anomaly.
+AI-powered log triage. Reads raw system logs, routes them through a local Gemma model,
+and produces a structured **incident report** — not just a flat list of errors.
+
+Two implementations, on purpose:
+
+| Script | What it is | Use |
+|---|---|---|
+| `main.py` | **Baseline** — one Gemma call per batch, single anomaly each | the simple version |
+| `pipeline.py` | **Agentic pipeline** — multi-anomaly extract → verify/escalate → correlate | the real project |
+
+## The agentic pipeline
+
+```
+Stage 1  EXTRACT     each batch → a LIST of every anomaly (not just one)
+Stage 3  VERIFY      high-severity / low-confidence findings get a second
+                     opinion — escalated to cloud Gemma if configured,
+                     otherwise self-verified locally. False positives dropped.
+Stage 2  CORRELATE   all surviving events → a few deduplicated INCIDENTS
+                     ("247 failed logins from 5 IPs = one brute-force attack")
+Stage 4  EVALUATE    score detection against Loghub ground-truth (evaluate.py)
+```
 
 ## Setup
 
 ```bash
-# 1. Install Ollama and pull the model
-ollama pull gemma2:2b
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+ollama pull gemma2:2b          # local model must be running
 
-# 2. Install Python dependency
-pip install ollama
+cp .env.example .env           # optional: add a cloud key for Stage 3 escalation
+```
 
-# 3. Run on default log file
+## Run
+
+```bash
+# Full agentic pipeline (writes output/anomalies.json + output/incidents.json)
+python pipeline.py
+
+# On any other log file
+python pipeline.py data/sample_500kb_organizer.log
+
+# Score it against ground truth
+python evaluate.py
+
+# Baseline, for comparison
 python main.py
-
-# 4. Run on a custom log file
-python main.py data/sample_500kb_organizer.log
 ```
 
-## Output
+## Cloud escalation (Stage 3)
 
-Results are written to `output/results.json`:
-```json
-[
-  {
-    "service_name": "sshd",
-    "timestamp": "Jun 14 15:16:02",
-    "error_severity": "CRITICAL",
-    "suggested_remediation": "Block IP 218.188.2.4, rotate root credentials"
-  }
-]
-```
+Optional. Set `CLOUD_API_KEY` in `.env` (any OpenAI-compatible endpoint — OpenRouter,
+Google AI Studio's OpenAI-compat URL, etc.). When enabled, only the hard cases
+(CRITICAL / low-confidence) are escalated to the larger cloud Gemma; the local 2B
+handles the easy majority. With no key set, the pipeline self-verifies locally.
 
 ## Data
 
 | File | Description |
 |---|---|
-| `data/Linux_2k.log` | Primary test input — 2000 real Linux syslog lines |
-| `data/sample_500kb_organizer.log` | 500KB sample for organizer distribution to students |
+| `data/Linux_2k.log` | Primary input — 2000 real Linux syslog lines |
+| `data/sample_500kb_organizer.log` | 500KB sample for organizer distribution |
+| `data/Linux_2k_structured.csv` | Loghub ground truth (event templates) for `evaluate.py` |

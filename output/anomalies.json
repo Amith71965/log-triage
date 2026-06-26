@@ -1,0 +1,102 @@
+[
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 15 14:53:34",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
+    "source_batch": 2,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 15 14:53:35",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
+    "source_batch": 2,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 15 14:53:36",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
+    "source_batch": 2,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 15 20:05:31",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
+    "source_batch": 2,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 16 04:10:22",
+    "error_severity": "INFO",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate session logs if it persists.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 16 04:10:23",
+    "error_severity": "INFO",
+    "evidence": "session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate session logs if it persists.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jun 16 04:16:17",
+    "error_severity": "WARNING",
+    "evidence": "ALERT exited abnormally with [1]",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate logrotate logs for details of the error.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 17 04:03:33",
+    "error_severity": "INFO",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate session logs if it persists.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 17 20:29:26",
+    "error_severity": "INFO",
+    "evidence": "session closed for user test",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate session logs if it persists.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 17 20:55:06",
+    "error_severity": "INFO",
+    "evidence": "connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net)",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate FTP session logs if it persists.",
+    "source_batch": 2,
+    "review": "auto-approved"
+  }
+]

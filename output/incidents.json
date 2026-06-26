@@ -1,0 +1,34 @@
+{
+  "incidents": [
+    {
+      "title": "Multiple SSH Authentication Failures",
+      "category": "security",
+      "severity": "WARNING",
+      "event_count": 5,
+      "affected_services": [
+        "sshd"
+      ],
+      "indicators": [
+        "rhost=061092085098.ctinets.com",
+        "d211-116-254-214.rev.krline.net",
+        "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=..."
+      ],
+      "summary": "Numerous SSH login attempts failed, indicating potential security breaches. The affected IP addresses and usernames require investigation.",
+      "recommended_action": "Analyze the failed logs for suspicious activities and investigate possible brute force attacks."
+    },
+    {
+      "title": "Logrotate Abnormal Termination",
+      "category": "filesystem",
+      "severity": "WARNING",
+      "event_count": 1,
+      "affected_services": [
+        "logrotate"
+      ],
+      "indicators": [
+        "ALERT exited abnormally with [1]"
+      ],
+      "summary": "Logrotate encountered an abnormal termination error. Check for system logs for details and any potential impact on system operations.",
+      "recommended_action": "Investigate the logrotate failure event to identify the root cause and mitigate any potential data loss or system instability."
+    }
+  ]
+}
