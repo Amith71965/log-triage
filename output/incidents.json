@@ -1,34 +1,126 @@
 {
   "incidents": [
     {
-      "title": "Multiple SSH Authentication Failures",
+      "title": "Brute-force SSH Login Attempts",
       "category": "security",
-      "severity": "WARNING",
-      "event_count": 5,
+      "severity": "CRITICAL",
+      "event_count": 143,
       "affected_services": [
         "sshd"
       ],
       "indicators": [
-        "rhost=061092085098.ctinets.com",
-        "d211-116-254-214.rev.krline.net",
-        "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=..."
+        "150.183.249.110",
+        "202.181.236.180",
+        "203.251.225.101",
+        "207.243.167.114",
+        "210.229.150.228",
+        "211.137.205.253",
+        "211.9.58.217",
+        "212.0.132.20"
       ],
-      "summary": "Numerous SSH login attempts failed, indicating potential security breaches. The affected IP addresses and usernames require investigation.",
-      "recommended_action": "Analyze the failed logs for suspicious activities and investigate possible brute force attacks."
+      "summary": "A significant number of SSH login attempts, originating from various IP addresses.",
+      "recommended_action": "Investigate the failed attempts and determine if there were any unauthorized activities."
     },
     {
-      "title": "Logrotate Abnormal Termination",
-      "category": "filesystem",
+      "title": "Unauthorized Login Attempts",
+      "category": "security",
       "severity": "WARNING",
       "event_count": 1,
       "affected_services": [
-        "logrotate"
+        "ssh"
       ],
       "indicators": [
-        "ALERT exited abnormally with [1]"
+        "rhost",
+        "root"
       ],
-      "summary": "Logrotate encountered an abnormal termination error. Check for system logs for details and any potential impact on system operations.",
-      "recommended_action": "Investigate the logrotate failure event to identify the root cause and mitigate any potential data loss or system instability."
+      "summary": "An attempt to login to the SSH service was made, potentially indicating security concerns.",
+      "recommended_action": "Review the recent access logs and investigate potential unauthorized login attempts."
+    },
+    {
+      "title": "Network Connection Problems",
+      "category": "network",
+      "severity": "ERROR",
+      "event_count": 62,
+      "affected_services": [
+        "combo"
+      ],
+      "indicators": [
+        "210.118.170.95",
+        "211.167.68.59",
+        "212.65.68.82",
+        "222.33.90.199",
+        "61.53.154.93",
+        "67.170.148.126",
+        "cyrus",
+        "rhost"
+      ],
+      "summary": "There are a number of connection issues detected that may be affecting services.",
+      "recommended_action": "Investigate the specific connections and related service logs."
+    },
+    {
+      "title": "SELinux Error Logging",
+      "category": "security",
+      "severity": "ERROR",
+      "event_count": 3,
+      "indicators": [
+        "218.69.108.57",
+        "cyrus",
+        "news"
+      ],
+      "summary": "Logs show errors related to SELinux module initialization and registration.",
+      "recommended_action": "Investigate the logs for specific error messages and fix any issues identified."
+    },
+    {
+      "title": "Syslogd Error Logging",
+      "category": "syslog",
+      "severity": "ERROR",
+      "event_count": 1,
+      "indicators": [],
+      "summary": "A log system error has been detected.",
+      "recommended_action": "Review the syslog output for details about the error."
+    },
+    {
+      "title": "ftpd Security Concerns",
+      "category": "service",
+      "severity": "WARNING",
+      "event_count": 67,
+      "affected_services": [
+        "ftpd"
+      ],
+      "indicators": [
+        "172.181.208.156",
+        "202.82.200.188",
+        "206.196.21.129",
+        "210.245.165.136",
+        "211.107.232.1",
+        "211.167.68.59",
+        "211.57.88.250",
+        "211.72.2.106"
+      ],
+      "summary": "ftpd is experiencing potential security threats, likely due to unauthorized access attempts.",
+      "recommended_action": "Review logs and investigate potential security vulnerabilities."
+    },
+    {
+      "title": "Logrotate Error",
+      "category": "service",
+      "severity": "WARNING",
+      "event_count": 1,
+      "indicators": [
+        "163.27.187.39"
+      ],
+      "summary": "The logrotate service may be encountering errors.",
+      "recommended_action": "Review the logs for more details about the error."
+    },
+    {
+      "title": "Klogind Authentication Error",
+      "category": "kernel",
+      "severity": "WARNING",
+      "event_count": 1,
+      "indicators": [
+        "163.27.187.39"
+      ],
+      "summary": "Authentication problems during kernel startup may be present.",
+      "recommended_action": "Investigate and identify any potential issues related to Kerberos authentication."
     }
   ]
 }

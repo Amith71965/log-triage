@@ -1,102 +1,3123 @@
 [
   {
-    "service_name": "sshd",
-    "timestamp": "Jun 15 14:53:34",
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
     "error_severity": "WARNING",
-    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 03:40:59",
+    "error_severity": "WARNING",
+    "evidence": "connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate connection details for ftpd service.",
+    "source_batch": 4,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 04:02:55",
+    "error_severity": "WARNING",
+    "evidence": "Received SNMP packet(s) from 67.170.148.126 ",
     "confidence": 0.9,
-    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
-    "source_batch": 2,
+    "suggested_remediation": "Check for potential SNMP issues.",
+    "source_batch": 4,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 20 09:20:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser=  user=guest",
+    "confidence": 0.95,
+    "suggested_remediation": "Review user privileges and access logs.",
+    "source_batch": 4,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 21 03:17:26",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser=  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Review user privileges and access logs.",
+    "source_batch": 4,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 21 03:17:26",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser=  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Review user privileges and access logs.",
+    "source_batch": 4,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 21 04:06:57",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser=  user=root",
+    "confidence": 0.85,
+    "suggested_remediation": "Review user privileges and access logs.",
+    "source_batch": 4,
     "review": "local-verified"
   },
   {
     "service_name": "sshd",
-    "timestamp": "Jun 15 14:53:35",
+    "timestamp": "Jun 22 03:17:35",
     "error_severity": "ERROR",
-    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
-    "confidence": 0.9,
-    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
-    "source_batch": 2,
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Verify SSH configuration and user access rules.",
+    "source_batch": 5,
     "review": "local-verified"
   },
   {
     "service_name": "sshd",
-    "timestamp": "Jun 15 14:53:36",
+    "timestamp": "Jun 22 03:17:46",
     "error_severity": "ERROR",
-    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com ",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com  user=root",
     "confidence": 0.9,
-    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
-    "source_batch": 2,
+    "suggested_remediation": "Verify SSH configuration and user access rules.",
+    "source_batch": 5,
     "review": "local-verified"
   },
   {
     "service_name": "sshd",
-    "timestamp": "Jun 15 20:05:31",
+    "timestamp": "Jun 22 03:17:56",
     "error_severity": "ERROR",
-    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net ",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com  user=root",
     "confidence": 0.9,
-    "suggested_remediation": "Investigate failed SSH authentication attempts for user unknown.",
-    "source_batch": 2,
+    "suggested_remediation": "Verify SSH configuration and user access rules.",
+    "source_batch": 5,
     "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 22 04:30:55",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net",
+    "confidence": 0.9,
+    "suggested_remediation": "Verify SSH configuration and user access rules.",
+    "source_batch": 5,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30",
+    "error_severity": "INFO",
+    "evidence": "connection from 210.245.165.136()",
+    "confidence": 0.7,
+    "suggested_remediation": "Review logs for potential security issues or connection failures.",
+    "source_batch": 5,
+    "review": "auto-approved"
   },
   {
     "service_name": "su",
-    "timestamp": "Jun 16 04:10:22",
+    "timestamp": "Jun 22 04:05:58",
     "error_severity": "INFO",
     "evidence": "session opened for user cyrus by (uid=0)",
-    "confidence": 0.8,
-    "suggested_remediation": "Investigate session logs if it persists.",
-    "source_batch": 2,
-    "review": "auto-approved"
-  },
-  {
-    "service_name": "su",
-    "timestamp": "Jun 16 04:10:23",
-    "error_severity": "INFO",
-    "evidence": "session closed for user cyrus",
-    "confidence": 0.8,
-    "suggested_remediation": "Investigate session logs if it persists.",
-    "source_batch": 2,
-    "review": "auto-approved"
-  },
-  {
-    "service_name": "logrotate",
-    "timestamp": "Jun 16 04:16:17",
-    "error_severity": "WARNING",
-    "evidence": "ALERT exited abnormally with [1]",
-    "confidence": 0.8,
-    "suggested_remediation": "Investigate logrotate logs for details of the error.",
-    "source_batch": 2,
-    "review": "auto-approved"
-  },
-  {
-    "service_name": "su",
-    "timestamp": "Jun 17 04:03:33",
-    "error_severity": "INFO",
-    "evidence": "session opened for user cyrus by (uid=0)",
-    "confidence": 0.8,
-    "suggested_remediation": "Investigate session logs if it persists.",
-    "source_batch": 2,
-    "review": "auto-approved"
-  },
-  {
-    "service_name": "su",
-    "timestamp": "Jun 17 20:29:26",
-    "error_severity": "INFO",
-    "evidence": "session closed for user test",
-    "confidence": 0.8,
-    "suggested_remediation": "Investigate session logs if it persists.",
-    "source_batch": 2,
+    "confidence": 0.6,
+    "suggested_remediation": "",
+    "source_batch": 5,
     "review": "auto-approved"
   },
   {
     "service_name": "ftpd",
-    "timestamp": "Jun 17 20:55:06",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 22 13:16:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 23 04:05:34 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 23 04:11:12 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user news by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 04:05:34 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 04:11:12 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user news by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible abuse attempts and adjust security settings if necessary.",
+    "source_batch": 6,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
     "error_severity": "INFO",
-    "evidence": "connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net)",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jun 24 18:55:11",
+    "error_severity": "INFO",
+    "evidence": "connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection and potential security concerns.",
+    "source_batch": 7,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 25 09:20:24 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 210.118.170.95 () at Sat Jun 25 09:20:24 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for suspicious connections.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 25 19:25:30 2005",
+    "error_severity": "WARNING",
+    "evidence": "connection from 211.167.68.59 () at Sat Jun 25 19:25:30 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for suspicious connections.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 26 04:04:17 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible privilege escalation.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 26 04:04:31 2005",
+    "error_severity": "ERROR",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate logrotate logs for errors.",
+    "source_batch": 8,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 26 04:04:34 2005",
+    "error_severity": "ERROR",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate logrotate logs for errors.",
+    "source_batch": 8,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 27 04:02:47 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible privilege escalation.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 27 04:02:48 2005",
+    "error_severity": "ERROR",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate logrotate logs for errors.",
+    "source_batch": 8,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 27 04:08:56 2005",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate for potential brute force or weak password attacks.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 27 08:10:24 2005",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate for potential brute force or weak password attacks.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 28 04:03:15 2005",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for possible privilege escalation.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jun 28 04:09:00 2005",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate for potential brute force or weak password attacks.",
+    "source_batch": 8,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:46",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
     "confidence": 0.7,
-    "suggested_remediation": "Investigate FTP session logs if it persists.",
-    "source_batch": 2,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:46",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:46",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:47",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:47",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:47",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:48",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:49",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:58:50",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 28 20:59:01",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=62-192-102-94.dsl.easynet.nl  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the log for authentication failures and investigate why they are occurring.",
+    "source_batch": 9,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 10:08:19",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 12:11:53",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=h64-187-1-131.gtconnect.net  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 12:11:53",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=h64-187-1-131.gtconnect.net  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 14:44:35",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=h64-187-1-131.gtconnect.net  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 29 14:44:35",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=h64-187-1-131.gtconnect.net  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and review user/host access control policies.",
+    "source_batch": 10,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:38",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18559]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[18559]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18557]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18550]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18547]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18549]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[18546]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "ERROR",
+    "evidence": "sshd(pam_unix)[18548]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 12:48:41",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[18555]: check pass; user unknown authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH logins from 'biblioteka.wsi.edu.pl' and examine the corresponding logs for details. Ensure proper authentication procedures are in place.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "klogind",
+    "timestamp": "Jun 30 20:53:04",
+    "error_severity": "ERROR",
+    "evidence": "KLogind Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate authentication failures and review the Kerberos logs for possible issues with authorization.",
+    "source_batch": 11,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jun 30 22:16:33",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for unusual login attempts, and review SSH configuration to identify potential security breaches.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "ERROR",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.9,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "ERROR",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.95,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  1 04:05:17",
+    "error_severity": "ERROR",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.8,
+    "suggested_remediation": "Check log rotation logs for any errors or anomalies.",
+    "source_batch": 13,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.75,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.95,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.75,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.85,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.85,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.95,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.75,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.9,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.95,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.9,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 12:52:44",
+    "log": "connection from 63.197.98.106 (adsl-63-197-98-106.dsl.mtry01.pacbell.net) at Mon Jul  4 12:52:44 2005",
+    "error_severity": "WARNING",
+    "confidence": 0.9,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 19:15:48",
+    "log": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 19:15:48",
+    "log": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "error_severity": "WARNING",
+    "confidence": 0.75,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 19:15:49",
+    "log": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "error_severity": "WARNING",
+    "confidence": 0.8,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "2023-07-04 19:15:51",
+    "log": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "error_severity": "WARNING",
+    "confidence": 0.85,
+    "source_batch": 16,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  4 19:15:54",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  4 19:15:57",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  4 19:15:59",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:36:28",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.229.150.228 ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:36:28",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.229.150.228 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:36:33",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.229.150.228 ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:36:36",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.229.150.228 ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  5 13:52:21",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.229.150.228 ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  5 13:52:21",
+    "error_severity": "WARNING",
+    "evidence": "connection from 211.72.2.106 () at Tue Jul  5 13:52:21 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Check FTP connections for potential security breaches.",
+    "source_batch": 17,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  6 02:22:31",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.16.122.48  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH connections and potential attackers.",
+    "source_batch": 17,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "udev",
+    "timestamp": "Jul  7 08:09:11",
+    "error_severity": "INFO",
+    "evidence": "removing device node '/udev/vcsa2' removing device node '/udev/vcs2'",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate if any devices are being properly removed.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "udev",
+    "timestamp": "Jul  7 08:09:11",
+    "error_severity": "INFO",
+    "evidence": "creating device node '/udev/vcs2' creating device node '/udev/vcsa2'",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate if any devices are being properly added.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  7 14:18:55",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c9063558.virtua.com.br ",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for incorrect user configuration, access logs and network traffic.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  7 14:18:57",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c9063558.virtua.com.br ",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for incorrect user configuration, access logs and network traffic.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  7 14:18:58",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c9063558.virtua.com.br ",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for incorrect user configuration, access logs and network traffic.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul  7 14:18:59",
+    "error_severity": "WARNING",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c9063558.virtua.com.br ",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for incorrect user configuration, access logs and network traffic.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  7 16:33:52",
+    "error_severity": "INFO",
+    "evidence": "connection from 202.82.200.188 () at Thu Jul  7 16:33:52 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Check for unusual traffic patterns and security vulnerabilities.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul  8 04:04:19",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0) session closed for user cyrus",
+    "confidence": 0.7,
+    "suggested_remediation": "Review system logs to understand the events and troubleshoot any issues.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jul  8 04:04:20",
+    "error_severity": "WARNING",
+    "evidence": "exited abnormally with [1]",
+    "confidence": 0.6,
+    "suggested_remediation": "Check logrotate configuration and logs for further information on the issue.",
+    "source_batch": 19,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 8 04:12:07",
+    "error_severity": "WARNING",
+    "evidence": "su(pam_unix)[19593]: session opened for user news by (uid=0) \n  su(pam_unix)[19593]: session closed for user news",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate sshd logs for abnormal activity and authentication failures.",
+    "source_batch": 20,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 8 20:14:55",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[20963]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=212.0.132.20  user=test\n  sshd(pam_unix)[20969]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=212.0.132.20  user=test",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate sshd logs for authentication failures from a specific user or IP address.",
+    "source_batch": 20,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jul 9 04:04:25",
+    "error_severity": "WARNING",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.7,
+    "suggested_remediation": "Review logrotate logs for details on the error and check if there's a need to restart/adjust the service.",
+    "source_batch": 20,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 11:35:59",
+    "error_severity": "INFO",
+    "evidence": "...connection from 211.57.88.250 () at Sat Jul  9 11:35:59 2005\n ... connection from 211.57.88.250 () at Sat Jul  9 11:35:59 2005 \n...connection from 211.57.88.250 () at Sat Jul  9 11:35:59 2005 ...",
+    "confidence": 0.9,
+    "suggested_remediation": "Check for unusual activity in FTPd logs (e.g., failed connections, unusually large file transfers) and investigate potential security risks.",
+    "source_batch": 20,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 12:16:52 2005",
+    "error_severity": "INFO",
+    "evidence": "connection from 211.167.68.59 () at Sat Jul  9 12:16:52 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Check the log file for detailed information on this connection.",
+    "source_batch": 21,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 12:59:44 2005",
+    "error_severity": "INFO",
+    "evidence": "connection from 81.171.220.226 () at Sat Jul  9 12:59:44 2005",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the source IP and check for potential malicious activity.",
+    "source_batch": 21,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ssh",
+    "timestamp": "Jul  9 19:34:06 2005",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=p15105218.pureserver.info  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Review the access logs for potential unauthorized login attempts.",
+    "source_batch": 21,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 22:53:19 2005",
+    "error_severity": "INFO",
+    "evidence": "connection from 206.196.21.129 (host129.206.196.21.maximumasp.com) at Sat Jul  9 22:53:19 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Review the log file for detailed information on this connection.",
+    "source_batch": 21,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul  9 22:53:19 2005",
+    "error_severity": "INFO",
+    "evidence": "connection from 206.196.21.129 (host129.206.196.21.maximumasp.com) at Sat Jul  9 22:53:22 2005",
+    "confidence": 0.8,
+    "suggested_remediation": "Review the log file for detailed information on this connection.",
+    "source_batch": 21,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:01:59",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:01",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:02",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:03",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:04",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:06",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:07",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:08",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:09",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:10",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:11",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:12",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:13",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:14",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:15",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:16",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:17",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:18",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:19",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:20",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:21",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:02:22",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Analyze failed authentication attempts, review logs for suspicious activity, and investigate potential misconfigurations.",
+    "source_batch": 24,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:03",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.75,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 10 16:03:05",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate and address the authentication failure issue.",
+    "source_batch": 25,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 11 17:58:21",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.137.205.253  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 11 17:58:23",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.137.205.253  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 11 17:58:22",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.137.205.253  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 04:03:40",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=68.143.156.89.nw.nuvox.net  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 04:03:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=68.143.156.89.nw.nuvox.net  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 04:03:42",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=68.143.156.89.nw.nuvox.net  user=root",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 04:09:44",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=68.143.156.89.nw.nuvox.net  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 12 04:09:45",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=68.143.156.89.nw.nuvox.net  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 14 01:03:48",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c51471f2c.cable.wanadoo.nl  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 15 01:03:48",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c51471f2c.cable.wanadoo.nl  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 15 01:03:48",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c51471f2c.cable.wanadoo.nl  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate failed SSH authentication attempts and potential security vulnerabilities.",
+    "source_batch": 26,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 15 01:03:50",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=c51471f2c.cable.wanadoo.nl  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate failed authentication attempts and analyze log entries for potential causes.",
+    "source_batch": 27,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 15 04:05:02",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.6,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jul 15 04:05:03",
+    "error_severity": "WARNING",
+    "evidence": "ALERT exited abnormally with [1]",
+    "confidence": 0.7,
+    "suggested_remediation": "Check logs for errors and determine the cause of abnormal behavior in logrotate.",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 15 23:42:43",
+    "error_severity": "WARNING",
+    "evidence": "connection from 211.107.232.1 at Fri Jul 15 23:42:43 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate connections and potential security threats.",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 15 23:42:43",
+    "error_severity": "WARNING",
+    "evidence": "connection from 211.107.232.1 at Fri Jul 15 23:42:43 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 16 04:07:32",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.6,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 16 04:13:59",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user news by (uid=0)",
+    "confidence": 0.6,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 16 08:14:04",
+    "error_severity": "WARNING",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:04 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "WARNING",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "WARNING",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "WARNING",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "",
+    "source_batch": 27,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 16 08:14:07",
+    "error_severity": "INFO",
+    "evidence": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the connection attempt and potential security implications.",
+    "source_batch": 28,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 19 07:35:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 20 04:05:02",
+    "error_severity": "INFO",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.7,
+    "suggested_remediation": "Check session logs and ensure proper access control.",
+    "source_batch": 33,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 20 04:11:28",
+    "error_severity": "INFO",
+    "evidence": "session closed for user news",
+    "confidence": 0.7,
+    "suggested_remediation": "Log in and check if the user has permission to perform actions associated with the logged-in sessions.",
+    "source_batch": 33,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 20 04:11:28",
+    "error_severity": "INFO",
+    "evidence": "session closed for user news",
+    "confidence": 0.7,
+    "suggested_remediation": "Log in and check if the user has permission to perform actions associated with the logged-in sessions.",
+    "source_batch": 33,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "INFO",
+    "evidence": "session closed for user news",
+    "confidence": 0.7,
+    "suggested_remediation": "Log in and check if the user has permission to perform actions associated with the logged-in sessions.",
+    "source_batch": 33,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 21 09:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.181.236.180  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the authentication failure and SSH config for potential causes (e.g., wrong key or public/private key mismatch). Check firewall rules.",
+    "source_batch": 33,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 22 19:29:09",
+    "error_severity": "WARNING",
+    "evidence": "connection from 67.95.49.172 () at Fri Jul 22 19:29:09 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate ftpd connections and logs.",
+    "source_batch": 35,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 23 04:09:37",
+    "error_severity": "WARNING",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate logrotate logs for errors.",
+    "source_batch": 35,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=85.44.47.166  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 23 20:04:41",
+    "error_severity": "ERROR",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.9.58.217  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate SSH authentication failures and logs.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 24 04:20:19",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.8,
+    "suggested_remediation": "Review the security configuration of the su command.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "su",
+    "timestamp": "Jul 24 04:20:19",
+    "error_severity": "WARNING",
+    "evidence": "session opened for user cyrus by (uid=0)",
+    "confidence": 0.7,
+    "suggested_remediation": "Review the security configuration of the su command.",
+    "source_batch": 35,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 24 13:46:32",
+    "error_severity": "INFO",
+    "evidence": "connection from 211.107.232.1 () at Sun Jul 24 13:46:32 2005 ",
+    "confidence": 0.7,
+    "suggested_remediation": "Check ftpd log for error messages.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "syslogd",
+    "timestamp": "Jul 24 04:20:42",
+    "error_severity": "ERROR",
+    "evidence": "logrotate: ALERT exited abnormally with [1]",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate syslogd logs for the error details and potential root cause.",
+    "source_batch": 36,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 24 13:46:32",
+    "error_severity": "INFO",
+    "evidence": "connection from 211.107.232.1 () at Sun Jul 24 13:46:32 2005 ",
+    "confidence": 0.8,
+    "suggested_remediation": "Monitor ftpd logs for any errors or warning messages during the connection attempts.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 24 08:31:57",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[22185]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.251.225.101  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check user permissions and system security settings to identify the authentication failure cause.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 24 08:31:59",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[22188]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.251.225.101  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check user permissions and system security settings to identify the authentication failure cause.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 24 08:31:59",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[22189]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.251.225.101  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check user permissions and system security settings to identify the authentication failure cause.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 24 08:31:59",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[22191]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.251.225.101  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check user permissions and system security settings to identify the authentication failure cause.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 24 08:31:59",
+    "error_severity": "WARNING",
+    "evidence": "sshd(pam_unix)[22191]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.251.225.101  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Check user permissions and system security settings to identify the authentication failure cause.",
+    "source_batch": 36,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 26 07:02:27",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=207.243.167.114  user=root",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate the SSH authentication failure on specific user's sessions.",
+    "source_batch": 38,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "logrotate",
+    "timestamp": "Jul 26 04:05:24",
+    "error_severity": "ERROR",
+    "evidence": "ALERT exited abnormally with [1]",
+    "confidence": 0.8,
+    "suggested_remediation": "Review logrotate logs for errors or potential configurations.",
+    "source_batch": 38,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "ftpd",
+    "timestamp": "Jul 26 05:47:42",
+    "error_severity": "INFO",
+    "evidence": "connection from 172.181.208.156 () at Tue Jul 26 05:47:42 2005 ",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate if the connection is legitimate and what actions are needed.",
+    "source_batch": 38,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "sshd",
+    "timestamp": "Jul 26 07:02:27",
+    "error_severity": "CRITICAL",
+    "evidence": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=207.243.167.114  user=root",
+    "confidence": 0.95,
+    "suggested_remediation": "Investigate the SSH authentication failure on specific user's sessions.",
+    "source_batch": 38,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "kernel",
+    "timestamp": "Jul 27 14:41:57 2005",
+    "error_severity": "ERROR",
+    "evidence": "Jul 27 14:41:57 combo kernel: Failure registering capabilities with the kernel\nJul 27 14:41:58 combo kernel: selinux_register_security:  Registering secondary module capability",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate further on why the SELinux registration failed and fix it.",
+    "source_batch": 39,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "kernel",
+    "timestamp": "Jul 27 14:41:58 2005",
+    "error_severity": "ERROR",
+    "evidence": "Jul 27 14:41:58 combo kernel: There is already a security framework initialized, register_security failed.\nJul 27 14:41:58 combo kernel: Failure registering capabilities with the kernel\nJul 27 14:41:58 combo kernel: selinux_register_security:  Registering secondary module capability",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate further on why the SELinux registration failed and fix it.",
+    "source_batch": 39,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "kernel",
+    "timestamp": "Jul 27 14:41:58 2005",
+    "error_severity": "WARNING",
+    "evidence": "Jul 27 14:41:58 combo kernel: selinux_register_security:  Registering secondary module capability\nJul 27 14:41:58 combo kernel: Capability LSM initialized",
+    "confidence": 0.9,
+    "suggested_remediation": "Investigate further on why the SELinux registration failed and fix it.",
+    "source_batch": 39,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "rpc.idmapd startup succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "Check the idmapd status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)",
+    "confidence": 0.8,
+    "suggested_remediation": "Investigate the dentry cache usage and potential bottlenecks.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Inode-cache hash table entries: 8192 (order: 3, 32768 bytes)",
+    "confidence": 0.7,
+    "suggested_remediation": "Check the inode cache usage and potential bottlenecks.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Mount-cache hash table entries: 512 (order: 0, 4096 bytes)",
+    "confidence": 0.7,
+    "suggested_remediation": "Investigate the mount cache usage and potential bottlenecks.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "CPU: L1 I cache: 16K, L1 D cache: 16K",
+    "confidence": 0.6,
+    "suggested_remediation": "Monitor CPU usage and performance for anomalies.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "CPU: L2 cache: 256K",
+    "confidence": 0.7,
+    "suggested_remediation": "Check for CPU utilization and potential bottlenecks.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Intel machine check architecture supported.",
+    "confidence": 0.6,
+    "suggested_remediation": "Ensure the Intel machine check support is functioning correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Intel machine check reporting enabled on CPU#0.",
+    "confidence": 0.8,
+    "suggested_remediation": "Review the Intel machine check reporting logs for any errors.",
+    "source_batch": 40,
+    "review": "local-verified"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "CPU: Intel Pentium III (Coppermine) stepping 06",
+    "confidence": 0.6,
+    "suggested_remediation": "Ensure the CPU is functioning correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Enabling fast FPU save and restore... done.",
+    "confidence": 0.6,
+    "suggested_remediation": "Verify if the FPU implementation is working correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Enabling unmasked SIMD FPU exception support... done.",
+    "confidence": 0.6,
+    "suggested_remediation": "Verify if the SIMD FPU exception support is working correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Checking 'hlt' instruction... OK.",
+    "confidence": 0.6,
+    "suggested_remediation": "Verify the CPU is running without any issues.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "random: Initializing random number generator:  succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "No action required.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:58 combo",
+    "error_severity": "WARNING",
+    "evidence": "Initializing random number generator:  succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "Verify the random number generation process is working correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "audit(1122475266.4294965305:0): initialized",
+    "confidence": 0.7,
+    "suggested_remediation": "Monitor the audit logs for potential security events.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "Bluetooth: hcid startup succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "Monitor the Bluetooth device status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "HCI daemon ver 2.4 started",
+    "confidence": 0.6,
+    "suggested_remediation": "Check the HCI daemon status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "Network settings: Setting network parameters:  succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "Investigate the Network settings for potential bottlenecks.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "sdpd startup succeeded",
+    "confidence": 0.6,
+    "suggested_remediation": "Monitor the SDP server status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "SELinux: Registering netfilter hooks",
+    "confidence": 0.6,
+    "suggested_remediation": "Investigate the SELinux logs for any security events.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "Initializing Cryptographic API",
+    "confidence": 0.6,
+    "suggested_remediation": "Verify the cryptographic system is operating correctly.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "PCI Hot Plug PCI Core version: 0.5",
+    "confidence": 0.6,
+    "suggested_remediation": "Investigate the PCI hotplug status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:41:59 combo",
+    "error_severity": "WARNING",
+    "evidence": "isapnp: Scanning for PnP cards... ",
+    "confidence": 0.6,
+    "suggested_remediation": "Investigate the isapnp logs for potential issues with PCI devices.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:42:00 combo",
+    "error_severity": "WARNING",
+    "evidence": "isapnp: No Plug & Play device found",
+    "confidence": 0.6,
+    "suggested_remediation": "Investigate the isapnp logs for potential issues with PCI devices.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:42:00 combo",
+    "error_severity": "WARNING",
+    "evidence": "Real Time Clock Driver v1.12",
+    "confidence": 0.6,
+    "suggested_remediation": "Monitor the Real Time Clock driver status and logs.",
+    "source_batch": 40,
+    "review": "auto-approved"
+  },
+  {
+    "service_name": "combo",
+    "timestamp": "Jul 27 14:42:00 combo",
+    "error_severity": "WARNING",
+    "evidence": "No Action Needed for this message.",
+    "confidence": 0.6,
+    "suggested_remediation": "No action required.",
+    "source_batch": 40,
     "review": "auto-approved"
   }
 ]
