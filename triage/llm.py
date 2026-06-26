@@ -51,6 +51,12 @@ def parse_json(text: str):
     if not text:
         return None
 
+    # Strip reasoning/thinking traces some models emit (e.g. Gemma 4's
+    # <thought>...</thought>) — they can contain stray braces that confuse
+    # the balanced-span fallback below.
+    text = re.sub(r"<thought>.*?</thought>", "", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE)
+
     # Strip markdown code fences if present.
     fenced = re.search(r"```(?:json)?\s*(.*?)```", text, re.DOTALL)
     candidate = fenced.group(1).strip() if fenced else text.strip()
