@@ -21,11 +21,11 @@ INCIDENTS_FILE = OUTPUT_DIR / "incidents.json"   # Stage 2 correlated incidents
 LOCAL_MODEL = os.getenv("LOCAL_MODEL", "gemma2:2b")
 
 # Cloud escalation (OpenAI-compatible Chat Completions endpoint).
-# Works with Google AI Studio's OpenAI-compat endpoint, OpenRouter, etc.
+# Defaults to Google AI Studio's OpenAI-compat endpoint with Gemma 4.
 # If CLOUD_API_KEY is unset, escalation is skipped gracefully.
 CLOUD_API_KEY = os.getenv("CLOUD_API_KEY", "")
-CLOUD_BASE_URL = os.getenv("CLOUD_BASE_URL", "https://openrouter.ai/api/v1")
-CLOUD_MODEL = os.getenv("CLOUD_MODEL", "google/gemma-3-27b-it")
+CLOUD_BASE_URL = os.getenv("CLOUD_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai")
+CLOUD_MODEL = os.getenv("CLOUD_MODEL", "gemma-4-31b-it")
 
 # --- Pipeline tuning ---
 BATCH_SIZE = int(os.getenv("BATCH_SIZE", "50"))
