@@ -1,0 +1,47 @@
+<mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" value="Baseline vs. Agentic Pipeline" style="text;html=1;align=center;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="380" y="20" width="400" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="bhead" value="BASELINE  (main.py)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="120" y="90" width="380" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="b1" value="Raw log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+      <mxGeometry x="120" y="160" width="110" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="b2" value="for batch:&#10;ask Gemma&#10;(1 anomaly)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+      <mxGeometry x="270" y="160" width="110" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="b3" value="38 flat&#10;JSON rows&#10;(repetitive)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+      <mxGeometry x="420" y="160" width="110" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="bnote" value="&#8226; 1 anomaly per batch (data loss)&#10;&#8226; no memory across batches&#10;&#8226; no quality gate&#10;&#8226; unprovable accuracy&#10;= a fancier grep" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;align=left;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="120" y="240" width="410" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="ahead" value="AGENTIC  (pipeline.py)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="640" y="90" width="420" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="a1" value="Raw log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+      <mxGeometry x="640" y="160" width="90" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="a2" value="EXTRACT&#10;all anomalies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+      <mxGeometry x="755" y="160" width="90" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="a3" value="VERIFY&#10;drop FPs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+      <mxGeometry x="870" y="160" width="90" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="a4" value="CORRELATE&#10;8 incidents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+      <mxGeometry x="985" y="160" width="90" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="anote" value="&#8226; every anomaly captured&#10;&#8226; 314 events &#8594; 8 narrated incidents&#10;&#8226; self-verification (reflection)&#10;&#8226; cloud escalation (routing)&#10;&#8226; measured precision / recall&#10;= an incident triage analyst" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;align=left;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="640" y="240" width="435" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="be1" style="endArrow=block;html=1;rounded=1;" edge="1" parent="1" source="b1" target="b2"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="be2" style="endArrow=block;html=1;rounded=1;" edge="1" parent="1" source="b2" target="b3"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="ae1" style="endArrow=block;html=1;rounded=1;" edge="1" parent="1" source="a1" target="a2"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="ae2" style="endArrow=block;html=1;rounded=1;" edge="1" parent="1" source="a2" target="a3"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="ae3" style="endArrow=block;html=1;rounded=1;" edge="1" parent="1" source="a3" target="a4"><mxGeometry relative="1" as="geometry" /></mxCell>
+  </root>
+</mxGraphModel>

@@ -1,0 +1,48 @@
+<mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" value="Agentic Log Triage Pipeline" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="380" y="20" width="400" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="input" value="Raw System Logs&#10;data/Linux_2k.log&#10;(2000 unstructured lines)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="60" y="120" width="180" height="80" as="geometry" />
+    </mxCell>
+    <mxCell id="s1" value="STAGE 1 — EXTRACT (Map)&#10;&#10;Local gemma2:2b&#10;Every batch &#8594; LIST of all anomalies&#10;+ confidence score" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;" vertex="1" parent="1">
+      <mxGeometry x="300" y="110" width="220" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="s3" value="STAGE 3 — VERIFY / ESCALATE&#10;&#10;Reflection + Routing&#10;CRITICAL / low-confidence &#8594;&#10;critic model second opinion&#10;false positives dropped" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;align=center;" vertex="1" parent="1">
+      <mxGeometry x="580" y="110" width="230" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="cloud" value="Cloud Gemma 4&#10;gemma-4-31b-it&#10;(Google AI Studio)&#10;hard cases only" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;align=center;dashed=1;" vertex="1" parent="1">
+      <mxGeometry x="600" y="280" width="190" height="80" as="geometry" />
+    </mxCell>
+    <mxCell id="s2" value="STAGE 2 — CORRELATE (Reduce)&#10;&#10;Group + dedupe in Python&#10;LLM writes incident narratives&#10;314 events &#8594; 8 incidents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;" vertex="1" parent="1">
+      <mxGeometry x="870" y="110" width="230" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="out" value="Incident Report&#10;output/incidents.json&#10;ranked, actionable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;" vertex="1" parent="1">
+      <mxGeometry x="910" y="280" width="180" height="80" as="geometry" />
+    </mxCell>
+    <mxCell id="s4" value="STAGE 4 — EVALUATE&#10;&#10;evaluate.py&#10;score vs Loghub ground truth&#10;Precision / Recall / F1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" vertex="1" parent="1">
+      <mxGeometry x="300" y="280" width="240" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="input" target="s1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="s1" target="s3">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="s3" target="s2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" value="escalate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="s3" target="cloud">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="s2" target="out">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" value="verified events" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="out" target="s4">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
