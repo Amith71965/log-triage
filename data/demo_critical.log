@@ -1,0 +1,20 @@
+Jun 23 02:01:14 combo sshd(pam_unix)[20881]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=root
+Jun 23 02:01:15 combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=root
+Jun 23 02:01:16 combo sshd(pam_unix)[20883]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=root
+Jun 23 02:01:18 combo sshd[20883]: Failed password for root from 218.188.2.4 port 1247 ssh2
+Jun 23 02:01:20 combo sshd(pam_unix)[20890]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.177.0.5 user=guest
+Jun 23 02:01:22 combo sshd[20890]: Failed password for guest from 61.177.0.5 port 33891 ssh2
+Jun 23 02:01:25 combo sshd[20895]: Failed password for invalid user admin from 200.83.21.9 port 4410 ssh2
+Jun 23 02:01:31 combo sshd[20899]: Failed password for invalid user test from 200.83.21.9 port 4455 ssh2
+Jun 23 02:04:59 combo kernel: EXT3-fs error (device hda2): ext3_find_entry: bad entry in directory #97384
+Jun 23 02:04:59 combo kernel: SCSI error : <0 0 0 0> return code = 0x08000002
+Jun 23 02:05:00 combo kernel: hda: drive_cmd: status=0x51 { DriveReady SeekComplete Error }
+Jun 23 02:05:00 combo kernel: end_request: I/O error, dev hda, sector 2104592
+Jun 23 02:05:01 combo kernel: Aborting journal on device hda2.
+Jun 23 02:05:02 combo kernel: ext3_abort called: Remounting filesystem read-only
+Jun 23 02:06:11 combo ftpd[21044]: ANONYMOUS FTP LOGIN FROM 211.46.0.9, (anonymous)
+Jun 23 02:06:12 combo ftpd[21044]: Transport endpoint is not connected
+Jun 23 02:06:13 combo ftpd[21044]: ALERT exited abnormally with [1]
+Jun 23 02:10:44 combo kernel: Out of Memory: Killed process 21100 (httpd)
+Jun 23 02:10:45 combo kernel: oom-killer: gfp_mask=0x201d2, order=0
+Jun 23 02:12:03 combo sshd[21200]: Failed password for root from 218.188.2.4 port 1390 ssh2

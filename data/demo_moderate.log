@@ -1,0 +1,20 @@
+Jun 22 04:02:01 combo crond(pam_unix)[2110]: session opened for user root by (uid=0)
+Jun 22 04:02:01 combo crond[2110]: (root) CMD (run-parts /etc/cron.hourly)
+Jun 22 04:02:02 combo crond(pam_unix)[2110]: session closed for user root
+Jun 22 04:11:09 combo syslogd 1.4.1: restart.
+Jun 22 04:11:09 combo syslog: syslogd startup succeeded
+Jun 22 06:30:14 combo ftpd[3921]: connection from 81.220.49.12 (host-81-220-49-12.example.net) at Wed Jun 22 06:30:14 2005
+Jun 22 06:30:45 combo ftpd[3921]: FTP session closed
+Jun 22 07:15:33 combo sshd(pam_unix)[4410]: session opened for user backup by (uid=0)
+Jun 22 07:16:02 combo sshd(pam_unix)[4410]: session closed for user backup
+Jun 22 08:44:19 combo ftpd[5102]: ANONYMOUS FTP LOGIN FROM 200.43.189.2, (anonymous)
+Jun 22 08:44:51 combo ftpd[5102]: ALERT exited abnormally with [1]
+Jun 22 09:02:10 combo kernel: usb 1-1: new full speed USB device using uhci_hcd
+Jun 22 09:10:55 combo logrotate: ALERT exited abnormally with [1]
+Jun 22 10:00:01 combo crond[6201]: (root) CMD (run-parts /etc/cron.daily)
+Jun 22 11:23:40 combo ftpd[7330]: connection from 211.59.0.1 (211.59.0.1) at Wed Jun 22 11:23:40 2005
+Jun 22 11:23:42 combo ftpd[7330]: lost connection to 211.59.0.1
+Jun 22 12:00:00 combo ntpd[1123]: synchronized to 192.168.1.1, stratum 2
+Jun 22 13:45:18 combo sshd(pam_unix)[8801]: session opened for user www by (uid=0)
+Jun 22 14:02:01 combo crond[9001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun 22 15:30:22 combo gpm[1645]: *** info [mice.c(1766)]: Cannot open /dev/psaux

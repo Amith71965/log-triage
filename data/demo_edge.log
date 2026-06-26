@@ -1,0 +1,16 @@
+Jun 24 03:14:00 combo kernel: [<c01234ab>] ??? trace incomplete @@@ %%%
+<<<TRUNCATED LINE no timestamp here just garbage \x00\x01\x02
+Jun 24 03:14:02 combo
+Jun 24 03:14:03 combo sshd[99999]: Failed password for root from 10.0.0.1 port
+{"not":"a log line","someone":"injected json"}
+Jun 24 03:14:05 combo ftpd[1234]: connection from 999.999.999.999 (invalid ip) at notadate
+Jun 24    03:14:06    combo     kernel:    multiple     spaces      everywhere
+Jun 24 03:14:07 combo sshd(pam_unix)[20881]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=
+DROP TABLE users; -- sneaky sql in a log
+Jun 24 03:14:09 combo kernel: temperature above threshold, cpu clock throttled (total events = 4711)
+Jun 24 03:14:10 combo
+Jun 24 03:14:11 combo named[1029]: error (network unreachable) resolving './NS/IN': 2001:dc3::35#53
+Jun 24 03:14:12 combo kernel: nfs: server 192.168.1.50 not responding, still trying
+Jun 24 03:14:13 combo kernel: nfs: server 192.168.1.50 OK
+Jun 24 03:14:14 combo 🔥🔥 emoji in the middle of a log line 🔥🔥 sshd crashed
+Jun 24 03:14:15 combo su(pam_unix)[3344]: authentication failure; logname=user1 uid=500 euid=0 tty=pts/1 ruser=user1 rhost= user=root
